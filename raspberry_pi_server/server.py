@@ -25,7 +25,7 @@ from typing import Dict, Set
 import websockets
 from websockets.server import WebSocketServerProtocol
 
-HOST = "0.0.0.0"
+HOST = "192.168.1.100"
 PORT = 8765
 WS_PATH = "/ws"
 
