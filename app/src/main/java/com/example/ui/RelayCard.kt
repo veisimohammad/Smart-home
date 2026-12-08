@@ -78,7 +78,7 @@ fun RelayCard(
 ) {
     val accentColor = relay.accent.toColor()
     val isOn = isConnected && relay.confirmedState == RelayState.ON
-    val isInteractive = isConnected && !relay.isPending
+    val isInteractive = isConnected && !relay.isPending && relay.confirmedState != RelayState.UNKNOWN
     val relayName = relayNameForChannel(relay.channel)
     val channelLabel = stringResource(R.string.channel_label_format, relay.channel.toPersianDigits())
 
