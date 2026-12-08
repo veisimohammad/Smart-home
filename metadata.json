@@ -1,0 +1,6 @@
+{
+  "name": "خانه هوشمند",
+  "description": "Smart Home Pro — اپلیکیشن حرفه‌ای فارسی برای کنترل چهار کانال رله مستقل متصل به رزبری‌پای از طریق وب‌سوکت در شبکه محلی",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

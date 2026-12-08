@@ -1,0 +1,44 @@
+<resources>
+    <string name="app_name">خانه هوشمند</string>
+    <string name="app_title">خانه هوشمند</string>
+    <string name="app_subtitle">کنترل هوشمند تجهیزات</string>
+
+    <!-- Relay names -->
+    <string name="relay_name_1">چراغ شماره ۱</string>
+    <string name="relay_name_2">چراغ شماره ۲</string>
+    <string name="relay_name_3">چراغ شماره ۳</string>
+    <string name="relay_name_4">چراغ شماره ۴</string>
+    <string name="channel_label_format">کانال %1$s</string>
+
+    <!-- Relay states -->
+    <string name="relay_state_on">روشن</string>
+    <string name="relay_state_off">خاموش</string>
+    <string name="relay_state_pending">در انتظار پاسخ…</string>
+    <string name="relay_state_unknown">وضعیت نامشخص</string>
+
+    <!-- Connection status -->
+    <string name="connection_connected">متصل به رزبری‌پای</string>
+    <string name="connection_connecting">در حال اتصال…</string>
+    <string name="connection_disconnected">ارتباط قطع شد</string>
+    <string name="connection_reconnecting">تلاش مجدد برای اتصال…</string>
+    <string name="connection_card_label">وضعیت ارتباط</string>
+    <string name="active_channels_summary">%1$s از ۴ روشن</string>
+    <string name="active_channels_unknown">در انتظار دریافت وضعیت</string>
+
+    <!-- Actions & section labels -->
+    <string name="section_relays_title">کنترل روشنایی</string>
+    <string name="action_reconnect">اتصال مجدد</string>
+    <string name="app_version_label">نسخه برنامه</string>
+
+    <!-- User feedback / errors -->
+    <string name="feedback_command_success">فرمان با موفقیت اجرا شد.</string>
+    <string name="feedback_command_failed">اجرای فرمان ناموفق بود.</string>
+    <string name="feedback_not_connected">ارتباط با رزبری‌پای برقرار نیست.</string>
+    <string name="feedback_status_failed">دریافت وضعیت تجهیزات ناموفق بود.</string>
+
+    <!-- Accessibility content descriptions -->
+    <string name="cd_app_logo">آیکون خانه هوشمند</string>
+    <string name="cd_connection_status">نشانگر وضعیت ارتباط با رزبری‌پای</string>
+    <string name="cd_relay_bulb">نشانگر وضعیت %1$s</string>
+    <string name="cd_relay_toggle">کلید کنترل %1$s</string>
+</resources>
