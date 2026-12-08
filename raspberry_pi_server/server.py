@@ -174,7 +174,7 @@ class RelayWebSocketServer:
             return
 
         channel = data.get("channel")
-        if not type(channel)  is not int or channel not in CHANNEL_TO_BCM_PIN or action not in ("ON", "OFF"):
+        if type(channel)  is not int or channel not in CHANNEL_TO_BCM_PIN or action not in ("ON", "OFF"):
             await websocket.send(
                 json.dumps(
                     {
@@ -182,7 +182,7 @@ class RelayWebSocketServer:
                         "id": cmd_id,
                         "success": False,
                         "device": "relay",
-                        "channel": channel if type(channel) else None,
+                        "channel": channel if type(channel) is int else None,
                     }
                 )
             )
