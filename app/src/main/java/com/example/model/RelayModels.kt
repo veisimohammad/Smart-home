@@ -144,7 +144,7 @@ object RelayProtocol {
         val success = json.optBoolean("success", false)
         val device = json.optString("device", "").trim().lowercase().ifEmpty { null }
 
-        if (device != null && device != DEVICE_RELAY) {
+        if (device != DEVICE_RELAY) {
             return ServerMessage.Ignored
         }
 
